@@ -1,0 +1,12 @@
+[sshd]
+enabled = true
+filter = sshd[mode=normal]
+backend = polling
+logpath = /var/log/auth.log
+port = 22
+maxretry = 5
+findtime = 60
+bantime = 600
+banaction = iptables-multiport
+ignoreip = 127.0.0.1/8 ::1
+usedns = no

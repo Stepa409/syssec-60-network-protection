@@ -1,0 +1,28 @@
+name: netology-network-protection
+services:
+  target:
+    build: ./target
+    cap_add: [NET_ADMIN, NET_RAW, SYS_NICE]
+    networks:
+      lab:
+        ipv4_address: 172.30.13.10
+    healthcheck:
+      test: [CMD-SHELL, 'fail2ban-client ping && pgrep suricata && pgrep sshd']
+      interval: 3s
+      timeout: 2s
+      retries: 20
+  attacker:
+    build: ./attacker
+    cap_add: [NET_RAW]
+    networks:
+      lab:
+        ipv4_address: 172.30.13.20
+    depends_on:
+      target:
+        condition: service_healthy
+networks:
+  lab:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.13.0/24
