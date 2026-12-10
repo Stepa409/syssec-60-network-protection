@@ -22,11 +22,12 @@ jobs:
           name: network-protection-evidence
           path: evidence/
           retention-days: 30
-      - name: Save verified evidence in repository
-        if: success()
+      - name: Save laboratory diagnostics and evidence
+        if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add evidence
-          git commit -m 'Add verified network protection laboratory evidence'
+          git diff --cached --quiet && exit 0
+          git commit -m 'Save network protection laboratory run logs'
           git push
