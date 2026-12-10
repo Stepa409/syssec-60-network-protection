@@ -1,0 +1,9 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-10 07:17 Europe
+Warning: 172.30.13.10 giving up on port because retransmission cap hit (0).
+Nmap scan report for netology-network-protection-target-1.netology-network-protection_lab (172.30.13.10)
+Host is up.
+
+PORT   STATE    SERVICE
+22/tcp filtered ssh
+
+Nmap done: 1 IP address (1 host up) scanned in 1.02 seconds

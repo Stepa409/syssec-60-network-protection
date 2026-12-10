@@ -1,0 +1,13 @@
+2026-12-10T07:17:17+00:00
+# nmap -sS 172.30.13.10
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-10 07:17 Europe
+Nmap scan report for netology-network-protection-target-1.netology-network-protection_lab (172.30.13.10)
+Host is up (0.0000040s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+MAC Address: 76:2C:64:C2:A0:FF (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.07 seconds
+2026-12-10T07:17:17+00:00

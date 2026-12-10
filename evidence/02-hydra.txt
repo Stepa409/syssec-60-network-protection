@@ -1,0 +1,30 @@
+Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).
+
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-12-10 07:17:31
+[WARNING] the waittime you set is low, this can result in errornous results
+[DATA] max 1 task per 1 server, overall 1 task, 12 login tries (l:2/p:6), ~12 tries per task
+[DATA] attacking ssh://172.30.13.10:22/
+[ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-01" - 1 of 12 [child 0] (0/0)
+[ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-02" - 2 of 12 [child 0] (0/0)
+[ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.13.10 - login "labuser01" - pass "NotARealPassword-03" - 3 of 12 [child 0] (0/0)
+[ERROR] all children were disabled due too many connection errors
+[ERROR] 1 target was disabled because of too many errors
+[ERROR] 1 targets did not complete
+0 of 1 target completed, 0 valid password found
+[INFO] Writing restore file because 2 server scans could not be completed
+Hydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-12-10 07:17:57
+Hydra/timeout exit status: 255

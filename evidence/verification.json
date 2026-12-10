@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "ack_scan_unfiltered": true,
+    "tcp_connect_ssh_http": true,
+    "syn_scan_ssh_http": true,
+    "service_detection": true,
+    "suricata_scan_syn": true,
+    "suricata_scan_ack": true,
+    "no_ban_after_scan": true,
+    "hydra_attempts": true,
+    "suricata_ssh_libssh": true,
+    "fail2ban_real_ban": true,
+    "fail2ban_ip_list": true,
+    "firewall_reject_rule": true,
+    "sshd_still_listening": true,
+    "http_still_accessible": true,
+    "ssh_blocked": true
+  },
+  "all_passed": true,
+  "alert_counts": {
+    "1000002": 2,
+    "1000001": 1,
+    "1000003": 2
+  },
+  "scan_alert_counts": {
+    "1000002": 1,
+    "1000001": 1
+  },
+  "01_start": "2026-12-10T07:17:13+00:00",
+  "01_end": "2026-12-10T07:17:31+00:00",
+  "02_start": "2026-12-10T07:17:31+00:00",
+  "02_end": "2026-12-10T07:17:58+00:00"
+}

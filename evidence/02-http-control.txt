@@ -1,0 +1,8 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-10 07:17 Europe
+Nmap scan report for netology-network-protection-target-1.netology-network-protection_lab (172.30.13.10)
+Host is up (0.00013s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+
+Nmap done: 1 IP address (1 host up) scanned in 0.02 seconds

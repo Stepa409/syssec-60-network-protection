@@ -1,0 +1,3 @@
+NAME                                     IMAGE                                  COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+netology-network-protection-attacker-1   netology-network-protection-attacker   "sleep infinity"         attacker   54 seconds ago   Up 49 seconds             
+netology-network-protection-target-1     netology-network-protection-target     "bash /usr/local/bin…"   target     54 seconds ago   Up 54 seconds (healthy)   

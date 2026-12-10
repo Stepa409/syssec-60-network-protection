@@ -1,0 +1,5 @@
+12/10/2026-10:17:13.551928  [**] [1:1000002:1] LAB TCP ACK scan rate [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.30.13.20:64294 -> 172.30.13.10:443
+12/10/2026-10:17:15.757130  [**] [1:1000001:1] LAB TCP SYN scan rate [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.30.13.20:33852 -> 172.30.13.10:25
+12/10/2026-10:17:31.732191  [**] [1:1000003:1] LAB SSH client handshake [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.30.13.20:54142 -> 172.30.13.10:22
+12/10/2026-10:17:31.820734  [**] [1:1000002:1] LAB TCP ACK scan rate [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.30.13.20:54142 -> 172.30.13.10:22
+12/10/2026-10:17:32.036417  [**] [1:1000003:1] LAB SSH client handshake [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.30.13.20:54154 -> 172.30.13.10:22
