@@ -7,7 +7,7 @@ services:
       lab:
         ipv4_address: 172.30.13.10
     healthcheck:
-      test: [CMD-SHELL, 'fail2ban-client ping && pgrep suricata && pgrep sshd']
+      test: [CMD-SHELL, "fail2ban-client ping && grep -q 'Engine started' /var/log/suricata/suricata.log && pgrep -x sshd"]
       interval: 3s
       timeout: 2s
       retries: 20

@@ -27,6 +27,8 @@ checks = {
     'fail2ban_real_ban': bool(re.search(r'\[sshd\]\s+Ban 172\.30\.13\.20', load('fail2ban.log'))),
     'fail2ban_ip_list': '172.30.13.20' in load('02-fail2ban-status.txt'),
     'firewall_reject_rule': '172.30.13.20' in load('02-iptables.txt') and 'REJECT' in load('02-iptables.txt'),
+    'sshd_still_listening': bool(re.search(r'LISTEN.*:22\s', load('02-listeners.txt'))),
+    'http_still_accessible': bool(re.search(r'80/tcp\s+open', load('02-http-control.txt'))),
     'ssh_blocked': bool(re.search(r'22/tcp\s+(filtered|closed)', load('02-block-check.txt'))),
 }
 summary = {'checks': checks, 'all_passed': all(checks.values()), 'alert_counts': dict(ids), 'scan_alert_counts': dict(scan_ids)}

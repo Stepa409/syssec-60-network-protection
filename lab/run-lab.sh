@@ -5,6 +5,7 @@ OUT="$(pwd)/../evidence"
 mkdir -p "$OUT"
 D=(docker compose)
 collect() {
+  "${D[@]}" ps -a > "$OUT/compose-status.txt" 2>&1 || true
   "${D[@]}" logs --no-color > "$OUT/containers.log" 2>&1 || true
   for file in eve.json fast.log suricata.log; do
     "${D[@]}" cp "target:/var/log/suricata/$file" "$OUT/$file" || true
@@ -14,13 +15,17 @@ collect() {
   done
 }
 trap collect EXIT
+# This dedicated project contains only the two disposable lab containers.
+"${D[@]}" down
+rm -f "$OUT/verification.json"
 "${D[@]}" build > "$OUT/build.log" 2>&1
 "${D[@]}" up -d --wait --wait-timeout 90
 for attempt in $(seq 1 30); do
   if "${D[@]}" logs target 2>&1 | grep -q 'Engine started'; then break; fi
   sleep 1
 done
-"${D[@]}" exec -T target suricata -T -c /etc/suricata/suricata.yaml -S /etc/suricata/rules/local.rules > "$OUT/rules-test.txt" 2>&1
+"${D[@]}" exec -T target mkdir -p /tmp/suricata-config-test
+"${D[@]}" exec -T target suricata -T -l /tmp/suricata-config-test -c /etc/suricata/suricata.yaml -S /etc/suricata/rules/local.rules > "$OUT/rules-test.txt" 2>&1
 {
   date -u -Is
   "${D[@]}" ps
@@ -58,6 +63,8 @@ done
 "${D[@]}" exec -T target iptables -L -n -v > "$OUT/02-iptables.txt"
 "${D[@]}" exec -T attacker nmap -sT -Pn -p22 --max-retries 0 --host-timeout 15s 172.30.13.10 > "$OUT/02-block-check.txt" 2>&1
 "${D[@]}" exec -T target iptables -L -n -v >> "$OUT/02-iptables.txt"
+"${D[@]}" exec -T target ss -lntp > "$OUT/02-listeners.txt"
+"${D[@]}" exec -T attacker nmap -sT -Pn -p80 --max-retries 0 --host-timeout 15s 172.30.13.10 > "$OUT/02-http-control.txt" 2>&1
 date -u -Is > "$OUT/02-end.txt"
 sleep 3
 collect
