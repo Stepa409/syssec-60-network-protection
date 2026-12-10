@@ -1,0 +1,4 @@
+target-1  | 2026-12-10 10:13:33,605 fail2ban.configreader   [23]: WARNING 'allowipv6' not defined in 'Definition'. Using default one: 'auto'
+target-1  | Server ready
+target-1  | i: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+target-1  | i: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
